@@ -1,0 +1,8 @@
+spring:
+  application:
+   name: Payment-Service
+  config:
+    import: "optional:configserver:http://localhost:8088"
+  cloud:
+    compatibility-verifier:
+      enabled: false
